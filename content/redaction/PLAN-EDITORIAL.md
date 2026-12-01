@@ -38,6 +38,6 @@ Note : 10 articles supplémentaires ont été publiés hors de cette file, dans 
 | obtenir-avis-google-commerce | obtenir plus d'avis Google pour son commerce | Demander au bon moment (après la récompense), lien direct, répondre aux avis | Publié le 2026-11-15 |
 | notification-push-vs-sms-commercant | notification push ou SMS pour son commerce | Coût par message, délivrabilité, consentement : le comparatif honnête | À écrire |
 | parrainage-clients-commerce | mettre en place un parrainage client | Le bouche-à-oreille organisé : mécanique, bonus, exemples de ratios | À écrire |
-| remplir-restaurant-semaine | remplir son restaurant en semaine | Le midi et les soirs creux : offres ciblées sur la base clients existante | À écrire |
+| remplir-restaurant-semaine | remplir son restaurant en semaine | Le midi et les soirs creux : offres ciblées sur la base clients existante | Publié le 2026-12-01 |
 | calculer-taux-fidelisation-commerce | calculer son taux de fidélisation | Définition, formule simple, comment le mesurer sans caisse connectée, seuils par métier | À écrire |
 | marketing-local-petit-commerce | marketing local pour petit commerce | Les canaux qui marchent à l'échelle d'un quartier, budget minimal, place de la fidélité | À écrire |
