@@ -36,8 +36,14 @@ Note : 10 articles supplémentaires ont été publiés hors de cette file, dans 
 | fideliser-clients-food-truck | fidéliser les clients de son food truck | Fidéliser sans adresse fixe, emplacements multiples, notification de l'emplacement du jour | Publié le 2026-09-15 |
 | augmenter-panier-moyen-commerce | augmenter le panier moyen de son commerce | Paliers de récompense, vente additionnelle, seuils psychologiques | Doublon, ignoré (déjà couvert par comment-augmenter-chiffre-affaires-commerce, section dédiée au même angle) |
 | obtenir-avis-google-commerce | obtenir plus d'avis Google pour son commerce | Demander au bon moment (après la récompense), lien direct, répondre aux avis | Publié le 2026-11-15 |
-| notification-push-vs-sms-commercant | notification push ou SMS pour son commerce | Coût par message, délivrabilité, consentement : le comparatif honnête | À écrire |
+| notification-push-vs-sms-commercant | notification push ou SMS pour son commerce | Coût par message, délivrabilité, consentement : le comparatif honnête | Publié le 2026-12-15 |
 | parrainage-clients-commerce | mettre en place un parrainage client | Le bouche-à-oreille organisé : mécanique, bonus, exemples de ratios | À écrire |
 | remplir-restaurant-semaine | remplir son restaurant en semaine | Le midi et les soirs creux : offres ciblées sur la base clients existante | Publié le 2026-12-01 |
 | calculer-taux-fidelisation-commerce | calculer son taux de fidélisation | Définition, formule simple, comment le mesurer sans caisse connectée, seuils par métier | À écrire |
 | marketing-local-petit-commerce | marketing local pour petit commerce | Les canaux qui marchent à l'échelle d'un quartier, budget minimal, place de la fidélité | À écrire |
+| segmenter-fichier-client-commerce | segmenter son fichier client | Distinguer nouveaux clients, réguliers, VIP et inactifs pour adapter offres et notifications | À écrire |
+| carte-fidelite-restauration-rapide | carte de fidélité pour restauration rapide | Rotation rapide de clients, scan en quelques secondes au comptoir, cumul sur des tickets courts et fréquents | À écrire |
+| offre-anniversaire-client-commerce | offre anniversaire client pour son commerce | Pourquoi et comment automatiser une récompense d'anniversaire, effet sur la fréquence de visite | À écrire |
+| fideliser-clients-barbier | fidéliser les clients de son salon de barbier | Fréquence de coupe régulière, rappel avant la repousse, offre anniversaire ou parrainage entre amis | À écrire |
+| choisir-logiciel-carte-fidelite | comment choisir son logiciel de carte de fidélité | Critères de choix : prix, simplicité, wallet natif ou application, qualité du support | À écrire |
+| fideliser-clients-boucherie | fidéliser les clients de sa boucherie | Panier moyen élevé mais visites espacées, relance avant le week-end, offres de saison | À écrire |
