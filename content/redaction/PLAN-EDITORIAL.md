@@ -42,7 +42,7 @@ Note : 10 articles supplémentaires ont été publiés hors de cette file, dans 
 | calculer-taux-fidelisation-commerce | calculer son taux de fidélisation | Définition, formule simple, comment le mesurer sans caisse connectée, seuils par métier | À écrire |
 | marketing-local-petit-commerce | marketing local pour petit commerce | Les canaux qui marchent à l'échelle d'un quartier, budget minimal, place de la fidélité | À écrire |
 | segmenter-fichier-client-commerce | segmenter son fichier client | Distinguer nouveaux clients, réguliers, VIP et inactifs pour adapter offres et notifications | À écrire |
-| carte-fidelite-restauration-rapide | carte de fidélité pour restauration rapide | Rotation rapide de clients, scan en quelques secondes au comptoir, cumul sur des tickets courts et fréquents | À écrire |
+| carte-fidelite-restauration-rapide | carte de fidélité pour restauration rapide | Rotation rapide de clients, scan en quelques secondes au comptoir, cumul sur des tickets courts et fréquents | Publié le 2027-01-01 |
 | offre-anniversaire-client-commerce | offre anniversaire client pour son commerce | Pourquoi et comment automatiser une récompense d'anniversaire, effet sur la fréquence de visite | À écrire |
 | fideliser-clients-barbier | fidéliser les clients de son salon de barbier | Fréquence de coupe régulière, rappel avant la repousse, offre anniversaire ou parrainage entre amis | À écrire |
 | choisir-logiciel-carte-fidelite | comment choisir son logiciel de carte de fidélité | Critères de choix : prix, simplicité, wallet natif ou application, qualité du support | À écrire |
